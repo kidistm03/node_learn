@@ -3,4 +3,4 @@ const server= http.createServer((req,res)=>{
     console.log("Method:" )
 
 })
-export.module=
+export.module=server;
